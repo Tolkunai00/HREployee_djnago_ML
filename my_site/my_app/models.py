@@ -1,0 +1,38 @@
+from django.db import models
+
+
+class HREmployeePrediction(models.Model):
+    Age = models.IntegerField()
+    DailyRate = models.IntegerField()
+    DistanceFromHome = models.IntegerField()
+    Education = models.IntegerField()
+    EnvironmentSatisfaction = models.IntegerField()
+    HourlyRate = models.IntegerField()
+    JobInvolvement = models.IntegerField()
+    JobLevel = models.IntegerField()
+    JobSatisfaction = models.IntegerField()
+    MonthlyIncome = models.IntegerField()
+    MonthlyRate = models.IntegerField()
+    NumCompaniesWorked = models.IntegerField()
+    PercentSalaryHike = models.IntegerField()
+    PerformanceRating = models.IntegerField()
+    RelationshipSatisfaction = models.IntegerField()
+    StockOptionLevel = models.IntegerField()
+    TotalWorkingYears = models.IntegerField()
+    TrainingTimesLastYear = models.IntegerField()
+    WorkLifeBalance = models.IntegerField()
+    YearsAtCompany = models.IntegerField()
+    YearsInCurrentRole = models.IntegerField()
+    YearsSinceLastPromotion = models.IntegerField()
+    YearsWithCurrManager = models.IntegerField()
+    BusinessTravel = models.CharField(max_length=50)
+    Department = models.CharField(max_length=50)
+    EducationField = models.CharField(max_length=50)
+    Gender = models.CharField(max_length=10)
+    JobRole = models.CharField(max_length=50)
+    MaritalStatus = models.CharField(max_length=20)
+    OverTime = models.CharField(max_length=10)
+    prediction = models.CharField(max_length=20)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+
